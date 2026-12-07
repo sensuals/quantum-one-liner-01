@@ -1,16 +1,14 @@
 # Quantum One-Liner Sprint entry.
-# Crosstalk lets one qubit copy its neighbour's instruction, and the
-# identical homework lands both of them in detention.
+# Electrons refuse to share one state; postdocs refuse to share one chair.
+# The quantum computer is curious about the difference.
 
-ENTRY = (
-    "I'm curious how crosstalk let Qubit 5 copy Qubit 4's instruction; "
-    "now both are in detention for handing in identical homework."
-)
+ENTRY = "I'm curious why electrons refuse one state while postdocs claim one chair."
 
 
 def main() -> None:
     # Deterministic: same bytes on every run, no network, no randomness.
     # The entry text above is the whole program output, written as-is.
+    # One line, one chair: the file holds exactly the entry and nothing else.
     import os
 
     os.makedirs("/output", exist_ok=True)
